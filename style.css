@@ -13,8 +13,14 @@ main {
     padding: 32px 40px;
 }
 
-                                                /* Header */
+/* /////////////////////////////////////      Header      //////////////////////////////////////////////// */
 
+nav {
+    background-color: #F7F8FC;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
 .main-div-nav {
     margin: 0 auto;
     /* border: 2px solid black; */
@@ -48,7 +54,7 @@ main {
     transform: rotate(4deg);
 }
 
-                                                /* Spans */
+   /*  /////////////////////////////  Spans  /////////////////// */
 
 .span-nav-div {
     display: flex;
@@ -79,6 +85,22 @@ main {
     animation: enrollnow  0.70s linear  0s 1 alternate;
 }
 
+.fa-angle-down {
+    /* position: absolute; */
+    transform: translate(-20%);
+    color: black;
+    top: 50%;
+    left: 50%;
+}
+
+.fa-play {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    color: white;
+    top: 50%;
+    left: 50%;
+}
+
 @keyframes enrollnow { 
     from { 
     box-shadow: -18px 9px 37px -41px rgba(255,255,255,0.75) inset;
@@ -92,8 +114,12 @@ main {
     }
 }
 
-.fa-arrow-up {
+.fa-arrow-up-right {
     /* display: inline-block; */
+    transform: translate(-50%, -50%);
+    color: white;
+    top: 50%;
+    left: 50%;
     animation: Arrowup  0.70s linear  0s infinite alternate;
 }
 
@@ -253,7 +279,7 @@ main {
 
 }
 
-/*                                              Section 2                                            */
+/* /////////////////////////////////////////////  Section 2  //////////////////////////////////////////// */
 
 .section2-main-div {
     margin: 32px auto 0px;
@@ -279,52 +305,24 @@ main {
     border-radius: 15px;
     overflow: hidden;
     width: 407.35px;
-    height: 260px;
+    height: 270px;
     position: relative;
 }
 
 .Section2-img-mid {
     width: 100%;
     height: 100%;
+    background-color: black;
+    transition: all 0.25s ease-in-out 0s;
 }
 
-.circle-section2-span {
-    width: 64px;
-    height: 64px;
-    /* border: 1px solid black; */
-    border-radius: 50%;
-    background-color: #E7000B;
-    position: absolute;
-    left: 50%;
-    top: 59%;
-    transform: translate(-50%, -50px);
+.Section2-img-mid:hover {
+    transform: scale3d(105%, 105%, 105%);
+    background-color: black;
+
 }
 
-.fa-angle-down {
-    /* position: absolute; */
-    transform: translate(-20%);
-    color: black;
-    top: 50%;
-    left: 50%;
-}
-
-.fa-arrow-up {
-    /* position: absolute; */
-    transform: translate(-50%, -50%);
-    color: white;
-    top: 50%;
-    left: 50%;
-}
-
-.fa-play {
-    position: absolute;
-    transform: translate(-50%, -50%);
-    color: white;
-    top: 50%;
-    left: 50%;
-}
-
-/*                                        Copy Kara he sir ke code se.                                  */
+/*         Copy Kara he sir ke code se.             */
 
 
 /* .circle-section2-span::after {
@@ -339,6 +337,24 @@ main {
 
 } */
 
+.circle-section2-span {
+    width: 64px;
+    height: 64px;
+    /* border: 1px solid black; */
+    border-radius: 50%;
+    background-color: #E7000B;
+    position: absolute;
+    left: 50%;
+    top: 59%;
+    transform: translate(-50%, -50px);
+    transition: all 0.25s ease 0s;
+}
+
+.Div-img2-Section2:hover span {
+    transform: scaleX(110%) scaleY(110%) translate(-45%, -45px);
+
+}
+
 .Div-img3-Section2 {
     width: 310.88px;
     height: 332.89px;
@@ -349,7 +365,7 @@ main {
     height: 100%;
 }
 
-/*                                                 Section 3                                           */
+/*  /////////////////////////////////////////////    Section 3   ///////////////////////////////////////    */
 
 
 .section3-main-div {
@@ -466,7 +482,7 @@ main {
     bottom: 40px;
 }
 
-/* /////////////////            Mistake ki waja se para or h3 lagana hi bhul gaya tha           /////////   */
+/* /////////////////            Mistake ho gai para or H3 nahi lagaya tha    //////////////////   */
 
 
 .DHP-S4 {
@@ -616,7 +632,6 @@ main {
     /* border: 1px solid purple; */
     padding: 6px;
     width: 960px;
-
     margin: 0px auto;
 }
 
@@ -628,14 +643,14 @@ main {
     list-style: none;
 }
 
-ul li {
+.ul-S5 li {
     padding: 12px 24px;
     opacity: 0.9;
     font-family: Montserrat, "Montserrat Fallback";
 
 }
 
-ul li:hover {
+.ul-S5 li:hover {
          
         background-color:lab(91.6229% -.159115 -2.26791);
         border-radius: 10px;
@@ -1000,7 +1015,7 @@ ul li:hover {
 .content-div-Section8 h2 {
     font-size: 36px;
     margin: 8px 0px 0px;
-    font-family: Montserrat, "Montserrat Fallback" ;
+    font-family: Montserrat, "Montserrat Fallback";
 }
 
 .content-div-Section8 p {
@@ -1098,81 +1113,629 @@ ul li:hover {
     gap: 6px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.div-space {
-    margin: 20px 0px;
-    border: 1px solid black;
-    height: 700px;
+.my-btn-S8 .fa-arrow-right {
+    transform: translate(0px, 2px);
+    opacity: 0.85;
 }
 
+.my-btn-S8:hover .fa-arrow-right {
+    transform: translate(5px, 2px);
+    transition: all 0.3s ease 0s;
+}
 
+/* ////////////////////////////////////////////     Section 9     ////////////////////////////////////////////*/
 
-
-
-
-
-
-
-
-
-
- 
-
-                          /* BOX KE UNDER PLAY BUTTON KO CENTER KARNE KE LIYE  */
-/* .main {
-    margin-left: 500px;
-    width: 200px;
-    height: 200px;
-    border: 3px solid black;
+.section9-main-div {
+    padding: 60px 0px 0px;
+    text-align: center;
+    height: 480px;
+    background: linear-gradient(to right, rgb(32, 118, 238), rgba(142, 199, 69, 0.71));
     position: relative;
 }
 
-.center {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    border: 2px solid black;
-    background-color: gray;
-    transform: translate(-50%, -50%);
-} */
-/* @media (min-width: 0px) and (max-width: 300px) {
-    div {
-        background-color: green;
-    }
-    }
-
-@media (min-width: 300px) and ( max-width: 600px) {
-    div {
-        background-color: orange;
-        width: 300px;
-        height: 700px;
-        border-radius: 50%;
-        
-    }
+.img-div-S9 {
+    height: 326.18px;
+    width: 100%;
+    height: 400px;
 }
-@media (min-width: 600px ) and (max-width: 1280px ) {
-    div {
-        font-size: 40px;
-        background-color: black;
-        border: 1px solid white;
-        color: white;
-    }
-} */
+
+.img-div-S9 img {
+    height: 100%;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.content-div-S9 {
+    padding: 0px 32px;
+    width: 45%;
+    margin: 0px auto;
+    position: absolute;
+    left: 25%;
+    bottom: 30px;
+}
+
+.content-div-S9 .h2-1 {
+    font-size: 36px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: white;
+}
+
+.content-div-S9 .h2-2 {
+    font-size: 36px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: white;
+    margin: 0px 0px 8px;
+}
+
+.content-div-S9 p {
+    color: #E0E0E0; 
+    font-size: 18px;
+    line-height: 30px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0px 16px;
+    padding: 0px 16px;
+}
+
+/* //////////////////////////////////////////     Section 10     ////////////////////////////////////////////*/
+
+.section10-main-div {
+    padding: 32px 40px;
+    text-align: center;
+}
+
+.Allitems-main-Section10 {
+    /* border: 2px solid black; */
+    margin: 0 auto;
+    width: 1080px;
+}
+
+.content-div-section10 {
+    /* border: 1px solid black; */
+    margin: 0px 0px 64px;
+
+}
+
+.div-span1-S10 {
+    margin: 0px auto 16px;
+    width: 157px;
+    display: block;
+}
+
+.content-div-section10 .span1-S10 {
+    font-size: 12px;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #2076EE;
+    padding: 4px 16px;
+    border-radius: 50px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -4px rgba(0, 0, 0, .1);
+
+}
+
+.content-div-section10 .span2-S10 {
+    font-size: 36px;
+    color: black;
+    font-weight: 700;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.content-div-section10 .span3-S10 {
+    font-size: 36px;
+    color: #2076EE;
+    font-weight: 700;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.content-div-section10 .span4-S10 {
+    font-size: 18px;
+    color: #2076EE;
+    font-weight: 700;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.content-div-section10 p {
+    width: 55%;
+    font-size: 18px;
+    line-height: 30px;
+    color: #686868;
+    margin: 0px auto;
+    padding: 0px 16px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/*  //////////////////   Content Div all Css in upper side  ///////////////////////////// */ 
+
+.Div-Box-Section10 {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 0px 64px;
+}
+
+.div-left-section10 {
+    /* border: 1px solid black; */
+    text-align: left;
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px;
+    width: 440px;
+    /* height: 297.2px; */
+}
+
+.div-left-section10 h3 {
+    transition: all 0.30s ease 0s;
+}
+
+.div-left-section10:hover h3 {
+    /* transition: all 0.30s ease 0s; */
+    transform: scale3d(105%, 105%, 105%);
+}
+
+.inner-content-div-S10 {
+   margin-top: 30px;
+}
+
+.div-svg {
+    width: 64px;
+    height: 64px;
+    background-color: #347DE3;
+    border-radius: 15px;
+
+}
+
+.fa-users-S10 {
+    font-size: 30px;
+    color: white;
+    transform: translate(35%, 50%);
+}
+
+.div-left-section10 h3 {
+    font-size: 30px;
+    font-weight: 800;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1D6CDA;
+}
+
+.div-left-section10 .P-S10 {
+    display: flex;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0px 0px 16px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #2076EE;
+}
+
+.div-left-section10 .P-span_S10 {
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+    justify-content: center;
+    align-items: center;
+    transform: translate(80%, 100%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #2076EE;
+}
+
+.div-left-section10 .P-2-S10 {
+    line-height: 25px;
+    width: 90%;
+    font-weight: 500;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #4B5563;
+}
+
+.div-left-section10 .P-3-S10 {
+    line-height: 25px;
+    font-weight: 500;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #4B5563;
+}
+
+/* /////////////////////////////////     Gradient Div    ///////////////////////////////////////      */
+
+.div-gradient-section10 {
+    /* border: 1px solid black; */
+    padding: 48px;
+    background: linear-gradient(to right, rgb(32, 118, 238), rgba(142, 199, 69, 0.71));
+    border-radius: 25px;
+}
+
+.div-gradient-section10 h3 {
+    color: white;
+    font-size: 36px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0px 0px 24px;
+}
+
+.div-gradient-section10 p {
+    color: white;
+    font-size: 20px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0px 104px 32px;
+}
+
+.S10-a-div {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.S10-a-div a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.S10-a-div .A1-S10 {
+    color: #2076EE;
+    background-color: white;
+    border-radius: 50px;
+    padding: 12px 20px;
+    box-shadow:  0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -4px rgba(0, 0, 0, .1);
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.S10-a-div .A1-S10:hover {
+    background-color: lab(96.1596% -.0823438 -1.13575);
+    transform: scale3d(105%, 105%, 105%);
+    transition: all 0.30s ease 0s;
+
+}
+
+.S10-a-div .A2-S10 {
+    border: 2px solid white;
+    color: white;
+    background-color: transparent;
+    border-radius: 50px;
+    padding: 12px 20px;
+    box-shadow:  0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -4px rgba(0, 0, 0, .1);
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.S10-a-div .A2-S10:hover {
+    background-color: #fff;
+    color: #2076EE;
+    transform: scale3d(105%, 105%, 105%);
+    transition: all 0.30s ease 0s;
+
+}
+
+/* //////////////////////////////////////////    Footer     ////////////////////////////////////////////*/
+
+
+footer {
+    /* border: 2px solid black; */
+    background: linear-gradient(to right bottom, rgb(26, 26, 26), rgb(45, 45, 45), rgb(26, 26, 26));
+}
+
+.Allitems-main-Section11 {
+    margin: 0 auto;
+    padding: 32px 40px;
+    max-width: 1080px;
+    width: 100%;
+    color: #9CA3AF;
+}
+
+.Left-Right-main-div {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.img-div-flex-foot {
+        /* border: 1px solid white; */
+
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 0px 0px 16px;
+}
+
+
+.img-div-L-foot {
+    width: 176px;
+    height: 49.5px;
+}
+
+.img-div-L-foot img {
+    width: 100%;
+    height: 100%;
+}
+
+.img-div-R-foot {
+    width: 152px;
+    height: 34.44px;
+}
+
+.img-div-R-foot img {
+    margin-top: 5px;
+    width: 100%;
+    height: 100%;
+}
+
+/* /////////////////////////////////////    Left-Side-Main-div CSS Start     ///////////////////////////////*/
+
+.Foot-left-main-div {
+    width: 325.33px;
+    /* border: 1px solid white; */
+}
+
+.Foot-left-main-div p {
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0px 0px 24px;
+    line-height: 25px;
+}
+
+.Inner-L-Sec-main-Div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    /* border: 1px solid white; */
+    margin: 0px 0px 24px;
+    font-size: 14px;
+}
+
+.adress-div-flex-foot {
+    /* border: 1px solid green; */
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.adress-div-flex-foot i {
+    color: rgb(32, 118, 238);
+    font-size: 20px;
+}
+
+.adress-div-flex-foot span {
+   line-height: 20px;
+   font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.call-div-flex-foot {
+    /* border: 1px solid green; */
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.call-div-flex-foot i {
+    color: rgb(142, 199, 69);
+    font-size: 20px;
+}
+
+.call-div-flex-foot span {
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.email-div-flex-foot {
+    /* border: 1px solid green; */
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.email-div-flex-foot i {
+    color: rgb(32, 118, 238);
+    font-size: 20px;
+}
+
+.email-div-flex-foot span {
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.Icon-div-flex-foot {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.Icon-div-flex-foot a {
+    color: rgb(156, 163, 175);
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 50%;
+    background-color: #2D2D2D;
+}
+
+.Icon-div-flex-foot a:hover {
+    transform: scale3d(110%, 110%, 110%);
+    transition: all 0.40s ease 0s;
+    background: linear-gradient(to right, rgb(32, 118, 238), rgba(142, 199, 69, 0.71));
+    color: white;
+}
+
+.playstore {
+    width: 24px;
+    height: 24px;
+}
+
+.Playbutton {
+    padding: 10px 16px;
+    margin: 24px 0px 0px;
+    background: linear-gradient(to right, rgb(32, 118, 238), rgba(142, 199, 69, 0.71));
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.10s ease 0s;
+}
+
+.Playbutton:hover {
+    transform: scale(1.03);
+}
+
+.Out-span {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.play-span-1 {
+    font-size: 9px;
+    font-family:  Montserrat, "Montserrat Fallback";
+    color: lab(85.1236% -.612259 -3.7138);
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.play-span-2 {
+    font-size: 15px;
+    font-weight: 600;
+    font-family:  Montserrat, "Montserrat Fallback";
+    color: lab(85.1236% -.612259 -3.7138);
+    margin: -2px 0px 0px;
+}
+
+
+/* /////////////////////////////////////    Right-Side-Main-div Css Start     ///////////////////////////////*/
+
+.Foot-right-main-div {
+    /* border: 1px solid white; */
+    display: flex;
+    gap: 150px;
+    width: 700px;
+}
+
+.middle-foot-div {
+    /* border: 1px solid white; */
+    display: flex;
+    gap: 50px;
+}
+
+.Inner-R-Sec-main-Div h3 {
+    line-height: 30px;
+    color: white;
+    font-size: 18px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0px 0px 24px;
+}
+
+.Inner-R-Sec-main-Div h3 span {
+    display: flex;
+    border-radius: 50px;
+    background: linear-gradient(to right, rgb(32, 118, 238), rgba(142, 199, 69, 0.71));
+    width: 45px;
+    height: 4px;
+}
+
+.Foot-ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Foot-ul li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.Inner-R-Sec-main-Div ul li {
+    list-style-type: none;
+    color: #9CA3AF;
+    font-size: 14px;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+}
+
+/* /////////////////////////////////    Footer Bottom   ////////////////////////////////////////////////*/
+
+.Foot-bottom-main-div {
+    border: 1px solid rgb(55, 65, 81);
+    background-color: rgb(26 26 26 / 50%);
+}
+
+.foot-bottom-flex-div {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 32px 40px;
+}
+
+.foot-bottom-content-div {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.foot-bottom-content-div p {
+    color: #9CA3AF;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+}
+
+.foot-bottom-content-div p span {
+    color: white;
+    font-weight: 600;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    
+}
+
+.privacy-terms-div-right {
+    display: flex;
+    gap: 25px;
+}
+
+.privacy-terms-div-right a {
+    color: #9CA3AF;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    text-decoration: none;
+}
+
+.foot-a-mid-div {
+    margin: 24px 0px 0px;
+    padding: 24px 0px 0px;
+    border-top: 1px solid rgb(255 255 255 / 6%);
+    display: flex;
+    justify-content: center;
+}
+
+.foot-a-mid-div a {
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    border: 1px solid rgb(255 255 255 / 10%);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.30s ease 0s;
+}
+
+.SP1-FL {
+    color: #9CA3AF;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.SP2-FR {
+    color: white;
+    font-weight: 700;
+    font-family: Montserrat, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.arrow-right-foot {
+    color: #9CA3AF;
+    transform: rotate(45deg);
+    font-size: 10px;
+}
+
+.foot-a-mid-div a:hover {
+   background-color: #2B2B2B;
+   transform: translateY(-3px);
+}
+
+.foot-a-mid-div a:hover i {
+    transform: translate(2px, -2px) rotate(45deg);
+    transition: all 0.30s ease 0s;
+
+}
